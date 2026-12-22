@@ -1,0 +1,7 @@
+.venv/
+.DS_Store
+__pycache__/
+mpl/
+hand.task*
+*.blend[0-9]*
+renders/
